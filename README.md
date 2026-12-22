@@ -2,7 +2,7 @@
 
 Personal portfolio site: Power BI Data Analyst, FP&A reporting, KPI development and data modelling.
 
-**Live site:** https://aharshith3.github.io
+**Live site:** [Portfolio Website](https://aharshith3.github.io/aharshith3/)
 
 [![Deploy](https://github.com/aharshith3/aharshith3.github.io/actions/workflows/deploy.yml/badge.svg)](https://github.com/aharshith3/aharshith3.github.io/actions/workflows/deploy.yml)
 
